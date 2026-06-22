@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OOM MAMAN</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    radial-gradient(circle at top,#1e3a8a,#020617);
+    overflow:hidden;
+}
+
+body::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:#2563eb;
+    border-radius:50%;
+    filter:blur(180px);
+    opacity:.4;
+    animation:float 8s ease-in-out infinite;
+}
+
+@keyframes float{
+    50%{transform:translateY(-30px);}
+}
+
+.card{
+    width:90%;
+    max-width:420px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:30px;
+    padding:35px 25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+.profile{
+    width:140px;
+    height:140px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid rgba(255,255,255,.8);
+    box-shadow:0 0 30px rgba(59,130,246,.8);
+}
+
+h1{
+    margin-top:15px;
+    font-size:30px;
+    font-weight:700;
+}
+
+.bio{
+    color:#dbeafe;
+    margin-top:5px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:16px;
+    margin:15px 0;
+    border-radius:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px) scale(1.03);
+}
+
+.wa{
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+}
+
+.yt{
+    background:linear-gradient(135deg,#ff0000,#cc0000);
+}
+
+.footer{
+    margin-top:25px;
+    font-size:13px;
+    color:#cbd5e1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="profil.jpg" class="profile">
+
+<h1>OOM MAMAN</h1>
+
+<p class="bio">
+Creator • YouTube • Content Sharing
+</p>
+
+<a href="https://wa.me/6283865885739" class="btn wa" target="_blank">
+📱 WhatsApp Saya
+</a>
+
+<a href="https://www.youtube.com/@oom_maman" class="btn yt" target="_blank">
+▶️ Channel YouTube
+</a>
+
+<div class="footer">
+Terima kasih sudah berkunjung ❤️
+</div>
+
+</div>
+
+</body>
+</html>
